@@ -101,9 +101,10 @@ Moves call recordings from the phone system to a speech-analytics service, with 
 
 | Repository | What it shows |
 | --- | --- |
-| [**invoice-anomaly-monitoring**](https://github.com/AbdalrahmanHelal/invoice-anomaly-monitoring) | Each vendor judged against its own history, with false-positive suppression and alert de-duplication. Synthetic data. |
+| [**egypt-real-estate-agent**](https://github.com/AbdalrahmanHelal/egypt-real-estate-agent) | Hybrid RAG + MCP agent: 13 MCP tools, ChromaDB search, competitor benchmarking for any developer, charts, RAGAS evaluation, CI tests. Synthetic data. |
+| [**invoice-anomaly-monitoring**](https://github.com/AbdalrahmanHelal/invoice-anomaly-monitoring) | Each vendor judged against its own history, with false-positive suppression and alert de-duplication. Streamlit review UI. Synthetic data. |
 
-🚧 **Coming next:** open versions of the email analyst, the camera pipeline, a privacy proxy for LLMs, and a real-estate data agent.
+🚧 **Coming next:** open versions of the legal assistant, the camera pipeline, the email analyst, and a privacy proxy for LLMs.
 
 ---
 
