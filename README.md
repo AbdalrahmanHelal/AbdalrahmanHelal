@@ -101,12 +101,13 @@ Moves call recordings from the phone system to a speech-analytics service, with 
 
 | Repository | What it shows |
 | --- | --- |
+| [**email-agent-guardrails**](https://github.com/AbdalrahmanHelal/email-agent-guardrails) | An analyst agent with SQL and Python answers email over business data, and the model never decides who may see what: access decided in code before any model reads the email, closed tables refused at three layers, an injected instruction blocked with nothing sent, every reply checked before it leaves. 113 tests, 38 of 38 planted mistakes caught. |
 | [**llm-privacy-gateway**](https://github.com/AbdalrahmanHelal/llm-privacy-gateway) | A gateway between AI agents and LLM providers: names, phones, national IDs and IBANs leave as stable codes and come back as real values, even in streamed answers. Arabic-aware, fail-closed, with a planted-mistakes harness that proves the tests catch real bugs. |
 | [**contract-redline-engine**](https://github.com/AbdalrahmanHelal/contract-redline-engine) | The model proposes, the code decides: safe Word tracked changes, an Arabic/English consistency check, and a negotiation playbook learned from past redlines with a precedent behind every edit. Fictional contracts. |
 | [**egypt-real-estate-agent**](https://github.com/AbdalrahmanHelal/egypt-real-estate-agent) | Hybrid RAG + MCP agent: 13 MCP tools, ChromaDB search, competitor benchmarking for any developer, charts, RAGAS evaluation, CI tests. Synthetic data. |
 | [**invoice-anomaly-monitoring**](https://github.com/AbdalrahmanHelal/invoice-anomaly-monitoring) | Each vendor judged against its own history, with false-positive suppression and alert de-duplication. Streamlit review UI. Synthetic data. |
 
-🚧 **Coming next:** open versions of the email analyst and the camera pipeline.
+🚧 **Coming next:** an open version of the camera pipeline.
 
 ---
 
