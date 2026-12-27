@@ -18,12 +18,12 @@ I build AI systems that a company's staff rely on every day, and I spend most of
 
 | | |
 | --- | --- |
-| **564 cameras** | watched by my vision pipeline, about **230,000 observations a month** reduced to **~9 verified alerts a day** |
+| **566 cameras** | watched by my vision pipeline, about **230,000 observations a month** reduced to **~9 verified alerts a day** |
 | **0.73 → 0.045** | false-positive rate of a water-leak detector I fine-tuned on 2,051 site frames and 1,258 hard negatives |
 | **3 AI analysts** | sales, payments and procurement, answering staff by email with full PDF reports |
 | **73 daily checks** | that find data and process problems every morning, with no model call |
-| **2,550 tests** | behind a 41,000-line bilingual legal assistant |
-| **2 years** | of AI in production at a real-estate developer, from intern to AI Developer |
+| **2,574 tests** | behind a 35,000-line bilingual legal assistant |
+| **2 years** | of AI in production, from intern to AI Developer |
 
 ---
 
@@ -49,7 +49,7 @@ flowchart LR
 - **A reviewer model** reads the whole report and its charts before anything is sent, and compares it with what was asked.
 - **73 daily checks** written as DAX, run with no model call, each finding saying what is wrong, why it matters and who should act.
 - **Learning from corrections:** when staff correct an analyst, the correction becomes a proposed rule that two people approve.
-- **A privacy layer for buyer data:** names reach the model only as keyed codes, and real names appear only in the final email.
+- **A privacy layer for customer data:** names reach the model only as keyed codes, and real names appear only in the final email.
 - **Video answers**, a **spend guard** that caps paid calls per hour, a **Teams assistant** for payment lookups, a **chat analyst** for finance staff, and an **SAP invoice monitor** that checks each vendor's postings against its own history every 15 minutes.
 
 *Part of a four-person platform for AI "digital employees" (eight in production). The analysts and everything listed above are my part.*
@@ -58,7 +58,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A["564 cameras<br/>5 sites"] --> B["3 YOLO detectors<br/>56 ms per frame"]
+    A["566 cameras<br/>5 sites"] --> B["3 YOLO detectors<br/>56 ms per frame"]
     B --> C["Must hold in<br/>3 of 4 samples"]
     C --> D["Local VLM check<br/>Qwen2.5-VL 7B"]
     D --> E["~9 urgent alerts a day<br/>in Arabic"]
@@ -79,7 +79,7 @@ flowchart LR
 ```
 
 - **The model only finds; code decides.** Every value in the output is written and verified by code.
-- About **41,000 lines of Python** and **2,550 automated tests**.
+- About **35,000 lines of Python** and **2,574 automated tests**.
 - Replaying real requests found two serious defects that every test had missed, because the tests checked the plan and not the finished file. Now the finished file is checked too.
 
 ### 📨 SAP email agent
@@ -143,6 +143,6 @@ Moves call recordings from the phone system to a speech-analytics service, with 
 
 **Let's talk** about AI systems that have to work on Monday morning, not just in the demo.
 
-[LinkedIn](https://www.linkedin.com/in/abdalrahman-elsayed/)
+[Email](mailto:abdalrahman.elsayed55@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdalrahman-elsayed/)
 
 </div>
