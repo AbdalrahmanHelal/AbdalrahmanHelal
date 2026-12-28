@@ -6,6 +6,8 @@
 
 I build AI systems that a company's staff rely on every day, and I spend most of my time on what happens after the demo.
 
+[**Portfolio**](https://abdalrahmanhelal.github.io/) · [Projects](https://abdalrahmanhelal.github.io/projects.html) · [Work with me](https://abdalrahmanhelal.github.io/services.html)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abdalrahman--elsayed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdalrahman-elsayed/)
 ![Location](https://img.shields.io/badge/Based%20in-Cairo%2C%20Egypt-555?style=flat-square)
 ![Languages](https://img.shields.io/badge/Works%20in-English%20%7C%20Arabic-555?style=flat-square)
